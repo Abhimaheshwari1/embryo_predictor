@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Results</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Prediction Results</h1>
+
+        <div class="model-result">
+            <h2>EfficientNet Model:</h2>
+            <p><strong>Score:</strong> {{ efficientnet_score }}</p>
+            <p><strong>Quality:</strong> {{ efficientnet_quality }}</p>
+            <p><strong>Succession Rate:</strong> {{ (efficientnet_score * 10) | round(2) }}%</p>
+        </div>
+
+        <div class="model-result">
+            <h2>ViT Model:</h2>
+            <p><strong>Score:</strong> {{ vit_score }}</p>
+            <p><strong>Quality:</strong> {{ vit_quality }}</p>
+            <p><strong>Succession Rate:</strong> {{ (vit_score * 10) | round(2) }}%</p>
+        </div>
+
+        <div class="model-result">
+            <h2>LSTM Model Hybrid:</h2>
+            <p><strong>Score:</strong> {{ lstm_score }}</p>
+            <p><strong>Quality:</strong> {{ lstm_quality }}</p>
+            <p><strong>Succession Rate:</strong> {{ (lstm_score * 10) | round(2) }}%</p>
+        </div>
+
+        <br>
+        <a href="/" class="back-button">Go Back</a>
+    </div>
+</body>
+</html>
